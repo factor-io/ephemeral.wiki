@@ -1,3 +1,11 @@
+The ultimate goal of Ephemeral is to create a API Service (and a ruby client + CLI) which acts as a single point to a farm of Docker hosts to execute short-lived work (like builds and test runs). At scale it requires that the Docker hosts be distributed (and scaled horizontally), while the API remains as the single point of entry (though it too can be horizontally scaled).
+
+Unlike a traditional "PaaS", this differs in a few ways:
+- The workloads run for a fixed amount of time (not indefinitely).
+- The workloads can be timeboxed to a specific time (e.g. 10 minutes to complete work).
+- The services which are running the work do not need to be reachable from the outside network.
+
+# Roadmap
 
 ## Iteration 1:
 - [Grape](https://github.com/intridea/grape) API service
