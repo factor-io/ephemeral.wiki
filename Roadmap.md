@@ -5,8 +5,6 @@ Unlike a traditional "PaaS", this differs in a few ways:
 - The workloads can be timeboxed (e.g. 10 minutes to complete work).
 - The services which are running the work do not need ingress networking.
 
-# Roadmap
-
 ## Iteration 0.A: Development environment
 Iteration 0.A is about setting up the development framework and environment including CI, CD, tests, badges, and Hello World functionality. The APIs will not implement the proper classes, methods, or logic; this is only about the development environment.
 - [ ] API Service based on [Grape](https://github.com/intridea/grape)
