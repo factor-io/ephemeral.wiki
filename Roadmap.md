@@ -34,7 +34,7 @@ While Iteration 0.A was about the development environment, Iterations 0.A is abo
 
 ## Iteration 1: E2E Demo
 This can be considered the first public release. At this point, we can create an end-to-end demo of the service; but not all runtimes, commands, or services are supported.
-- [ ] Demonstrate running `eph ruby https://github.com/skierkowski/hello/archive/master.zip bundle exec rake` from the command-line.
+- [ ] Demonstrate running `eph run ruby https://github.com/skierkowski/hello/archive/master.zip bundle exec rake` from the command-line.
   - [ ] Runs the command `bundle exec rake` on the repo.
   - [ ] It will display the job number (e.g. 543234)
 - [ ] Demonstrate running `eph logs 543234`
