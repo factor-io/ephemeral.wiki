@@ -7,23 +7,23 @@ Unlike a traditional "PaaS", this differs in a few ways:
 
 ## Iteration 0.A: Development environment
 Iteration 0.A is about setting up the development framework and environment including CI, CD, tests, badges, and Hello World functionality. The APIs will not implement the proper classes, methods, or logic; this is only about the development environment.
-- [ ] API Service based on [Grape](https://github.com/intridea/grape)
+- [x] API Service based on [Grape](https://github.com/intridea/grape)
   - [x] Tests implemented with RSpec
-  - [ ] Continuous Integration with Travis
-  - [ ] Continuous Deployment to Heroku
-  - [ ] Badges for Code Climate, Test Coverage, Build Status
+  - [x] Continuous Integration with Travis
+  - [x] Continuous Deployment to Heroku
+  - [x] Badges for Code Climate, Test Coverage, Build Status
   - [x] Implements basic Hello World functionality
 - [ ] [Ephemeral Client](https://github.com/factor-io/ephemeral-client) library and CLI gem.
   - [x] Tests implemented with RSpec
   - [x] Continuous Integration with Travis
   - [ ] Continuous Deployment to Ruby Gems
   - [x] Badges for Code Climate, Test Coverage, Build Status, Gem version, Docs
-  - [ ] Implements basic Hello World functionality
-- [ ] Worker process based on [Sidekiq](https://github.com/mperham/sidekiq)
-  - [ ] Tests implemented with RSPec
-  - [ ] Continuous Integration with Travis
-  - [ ] Continuous Deployment to Heroku
-  - [ ] Able to receive work requests from Redis (using IRB to push work)
+  - [x] Implements basic Hello World functionality
+- [x] Worker process based on [Sidekiq](https://github.com/mperham/sidekiq)
+  - [x] Tests implemented with RSPec
+  - [x] Continuous Integration with Travis
+  - [x] Continuous Deployment to Heroku
+  - [x] Able to receive work requests from Redis (using IRB to push work)
 
 ## Iteration 0.B: Stubbed application
 While Iteration 0.A was about the development environment, Iterations 0.A is about stubbing out the application. This means all the classes and method definitions will be created, but the logic inside of them will not be defined. The tests will be placeholder tests designed to pass.
