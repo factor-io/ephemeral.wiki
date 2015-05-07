@@ -13,10 +13,10 @@ Iteration 0.A is about setting up the development framework and environment incl
   - [x] Continuous Deployment to Heroku
   - [x] Badges for Code Climate, Test Coverage, Build Status
   - [x] Implements basic Hello World functionality
-- [ ] [Ephemeral Client](https://github.com/factor-io/ephemeral-client) library and CLI gem.
+- [x] [Ephemeral Client](https://github.com/factor-io/ephemeral-client) library and CLI gem.
   - [x] Tests implemented with RSpec
   - [x] Continuous Integration with Travis
-  - [ ] Continuous Deployment to Ruby Gems
+  - [x] Continuous Deployment to Ruby Gems
   - [x] Badges for Code Climate, Test Coverage, Build Status, Gem version, Docs
   - [x] Implements basic Hello World functionality
 - [x] Worker process based on [Sidekiq](https://github.com/mperham/sidekiq)
@@ -27,22 +27,22 @@ Iteration 0.A is about setting up the development framework and environment incl
 
 ## Iteration 0.B: Stubbed application
 While Iteration 0.A was about the development environment, Iterations 0.A is about stubbing out the application. This means all the classes and method definitions will be created, but the logic inside of them will not be defined. The tests will be placeholder tests designed to pass.
-- [ ] Stub the API resources/endpoints for the API Service and Worker.
-- [ ] Stub an Adapter Model to integrate with Docker providers (e.g. Tutum).
-- [ ] Stub Tutum as an Adapter.
-- [ ] Ephemeral Client fully wraps all the calls to the API Service. This client should be done.
+- [x] Stub the API resources/endpoints for the API Service and Worker.
+- [x] Stub an Adapter Model to integrate with Docker providers (e.g. Tutum).
+- [x] Stub Tutum as an Adapter.
+- [x] Ephemeral Client fully wraps all the calls to the API Service. This client should be done.
 
 ## Iteration 1: E2E Demo
 This can be considered the first public release. At this point, we can create an end-to-end demo of the service; but not all runtimes, commands, or services are supported.
-- [ ] Demonstrate running `eph run ruby https://github.com/skierkowski/hello/archive/master.zip bundle exec rake` from the command-line.
-  - [ ] Runs the command `bundle exec rake` on the repo.
-  - [ ] It will display the job number (e.g. 543234)
+- [x] Demonstrate running `eph build https://github.com/skierkowski/hello/archive/master.zip middleman` from the command-line.
+  - [x] Runs the command `bundle exec rake` on the repo.
+  - [x] It will display the job number (e.g. 543234)
 - [ ] Demonstrate running `eph logs 543234`
   - [ ] Returns the output of the previous command
 - [ ] Implement core functionality in the API Service and Worker
   - [ ] All critical-path APIs are fully functional
-  - [ ] The build runtime [buildpack-deps](https://registry.hub.docker.com/_/buildpack-deps/) is implemented to run the [Ruby build runtime](https://github.com/docker-library/docs/tree/master/ruby)
-  - [ ] Adapter for Tutum is implement
+  - [x] The build runtime [buildpack-deps](https://registry.hub.docker.com/_/buildpack-deps/) is implemented to run the [Ruby build runtime](https://github.com/docker-library/docs/tree/master/ruby)
+  - [x] Adapter for Tutum is implement
 
 ## Iteration 2: Production-ready
 - [ ] Add authentication and registration to the API Service and CLI tool
