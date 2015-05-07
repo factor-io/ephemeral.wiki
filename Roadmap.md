@@ -51,6 +51,7 @@ This can be considered the first public release. At this point, we can create an
 - [ ] Implement the full list of supported runtimes from docker-library
 - [ ] Add proper error handling
 - [ ] Improve test coverage if needed after Iteration 1.
+- [ ] Client Lib is fully documented
 
 ## Iteration 3: Scaling
 - [ ] Add more service provider adapters
