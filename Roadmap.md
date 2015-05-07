@@ -43,6 +43,7 @@ This can be considered the first public release. At this point, we can create an
   - [ ] All critical-path APIs are fully functional
   - [x] The build runtime [buildpack-deps](https://registry.hub.docker.com/_/buildpack-deps/) is implemented to run the [Ruby build runtime](https://github.com/docker-library/docs/tree/master/ruby)
   - [x] Adapter for Tutum is implement
+  - [ ] Worker uses ephemeral-client for all updates to API; Client lib implements all operations on API
 
 ## Iteration 2: Production-ready
 - [ ] Add authentication and registration to the API Service and CLI tool
