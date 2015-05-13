@@ -37,8 +37,8 @@ This can be considered the first public release. At this point, we can create an
 - [x] Demonstrate running `eph build https://github.com/skierkowski/hello/archive/master.zip middleman` from the command-line.
   - [x] Runs the command `bundle exec rake` on the repo.
   - [x] It will display the job number (e.g. 543234)
-- [ ] Demonstrate running `eph logs 543234`
-  - [ ] Returns the output of the previous command
+- [x] Demonstrate running `eph logs 543234`
+  - [x] Returns the output of the previous command
 - [ ] Implement core functionality in the API Service and Worker
   - [ ] All critical-path APIs are fully functional
   - [x] The build runtime [buildpack-deps](https://registry.hub.docker.com/_/buildpack-deps/) is implemented to run the [Ruby build runtime](https://github.com/docker-library/docs/tree/master/ruby)
