@@ -50,8 +50,8 @@ This can be considered the first public release. At this point, we can create an
 - [ ] Implement an endpoint to GET files after a build is complete
 - [ ] Implement the full list of supported runtimes from docker-library
 - [ ] Add proper error handling
-- [ ] Improve test coverage if needed after Iteration 1.
 - [ ] Client Lib is fully documented
+- [ ] http://ephemeral.io/ site has getting started guide
 
 ## Iteration 3: Scaling
 - [ ] Add more service provider adapters
